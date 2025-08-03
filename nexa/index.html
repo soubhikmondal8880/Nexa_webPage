@@ -1,0 +1,668 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>nexa</title>
+
+    <!------------------------------------------------ aos link ---------------------------------------------------------->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <!-------------------------------------------- Link Swiper's CSS ----------------------------------------------------->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+    <!----------------------------------- bootstrap css cdn -------------------------------------------------------------->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+
+    <!--------------------------------------------- fontawesome cdn ------------------------------------------------------->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+        integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/brands.min.css"
+        integrity="sha512-58P9Hy7II0YeXLv+iFiLCv1rtLW47xmiRpC1oFafeKNShp8V5bKV/ciVtYqbk2YfxXQMt58DjNfkXFOn62xE+g=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/fontawesome.min.css"
+        integrity="sha512-v8QQ0YQ3H4K6Ic3PJkym91KoeNT5S3PnDKvqnwqFD1oiqIl653crGZplPdU5KKtHjO0QKcQ2aUlQZYjHczkmGw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/regular.min.css"
+        integrity="sha512-8hM9a+2hrLBhOuB3uiy+QIXBsu6Qk+snsP1CboFQW6pdt/yYz0IcDp/+CGv5m39r9doGUc/zw6aBpyLF6XFgzg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/solid.min.css"
+        integrity="sha512-DzC7h7+bDlpXPDQsX/0fShhf1dLxXlHuhPBkBo/5wJWRoTU6YL7moeiNoej6q3wh5ti78C57Tu1JwTNlcgHSjg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <!------------------------------------------------- css link --------------------------------------------------------->
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<!------------------------------------------------------- body ----------------------------------------------------------->
+
+<body>
+    <!------------------------------------------------------- header ----------------------------------------------------------->
+    <header>
+        <!------------------------------------------------------- navbar ----------------------------------------------------------->
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark " data-bs-theme="dark">
+            <div class="container">
+                <a class="navbar-brand" href="#">
+                    <img src="./images/logo.png" alt="logo">
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                    aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <form class="d-flex d-md-block d-none" role="search">
+                    <input class="form-control me-2" type="search" placeholder="Search by Anything"
+                        aria-label="Search" />
+                </form>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="#">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Blogs</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Pages</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">NFT Collections</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Products</a>
+                        </li>
+                    </ul>
+                    <a href="#" class="btn btn-outline-danger me-4">Log In</a>
+                    <a href="#" class="btn btn-outline-danger">Create NFT</a>
+                </div>
+            </div>
+        </nav>
+
+    </header>
+
+    <!------------------------------------------------------- main ----------------------------------------------------------->
+    <main>
+        <!------------------------------------------------------- banner----------------------------------------------------------->
+        <section class="banner bg-black">
+            <div class="container">
+                <div class="row">
+                    <div class="banner_items align-items-center">
+                        <div class="banner_content col-md-6 col-lg-5 text-center text-md-start mb-4 mb-md-0 ">
+                            <h1 class="text-white">Discover rare artworks by world class artists</h1>
+                            <p class="text-secondary">Ethrik, a Global B2B SaaS, empowers you to launch your own white
+                                label
+                                NFT store or NFT Marketplace without any technical knowledge.</p>
+                            <a href="#" class="btn btn-outline-danger me-4 my-4">Place a bid</a>
+                            <a href="#" class="btn btn-outline-light me-4 my-4">View artwork</a>
+                        </div>
+                        <div class="banner_content col-lg-7 col-md-6 text-center">
+                            <img src="./images/banner.png" alt="banner" class="img-fluid">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!--------------------------------------------------------- artwork ------------------------------------------------------>
+        <section class="section_padding">
+            <div class="container">
+                <div class="artwork d-flex justify-content-between align-items-center py-4">
+                    <h2 class="section_heading">Latest Artwork</h2>
+                    <div class="icon d-flex text-white">
+                        <a href="#"><i class="fa-solid fa-angle-left mx-4"></i></a>
+                        <a href="#"><i class="fa-solid fa-angle-right"></i></a>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-lg-3 col-md-6 col-sm-12 mb-5">
+                        <img src="./images/art1.png" alt="art1" height="100%" width="100%">
+                    </div>
+                    <div class="col-lg-3 col-md-6 col-sm-12 mb-5">
+                        <img src="./images/art2.png" alt="art2" height="100%" width="100%">
+                    </div>
+                    <div class="col-lg-3 col-md-6 col-sm-12 mb-5">
+                        <img src="./images/art3.png" alt="art3" height="100%" width="100%">
+                    </div>
+                    <div class="col-lg-3 col-md-6 col-sm-12 mb-5">
+                        <img src="./images/art4.png" alt="art4" height="100%" width="100%">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!----------------------------------------------- auction ------------------------------------------------------->
+        <section class="section_padding">
+            <div class="container">
+                <div class="artwork d-flex justify-content-between align-items-center py-4">
+                    <h2 class="section_heading">Live Auction</h2>
+                    <div class="icon d-flex text-white">
+                        <i class="fa-solid fa-angle-left mx-4"></i>
+                        <i class="fa-solid fa-angle-right"></i>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-lg-3 col-md-6 col-sm-12 mb-5">
+                        <div class="auction_content">
+                            <img src="./images/auc1.png" alt="auc1" height="100%" width="100%" class="mb-4">
+                            <div class="auc_upper d-flex justify-content-between mb-3">
+                                <span><b>Avril15.eth</b></span>
+                                <span class="green_text">4.4 ETH</span>
+                            </div>
+                            <div class="auc_lower d-flex justify-content-between align-items-center">
+                                <span class="text-secondary">14 hours left</span>
+                                <a href="#" class="btn btn-outline-danger">Place a bid</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6 col-sm-12 mb-5">
+                        <div class="auction_content">
+                            <img src="./images/auc2.png" alt="auc2" height="100%" width="100%" class="mb-4">
+                            <div class="auc_upper d-flex justify-content-between mb-3">
+                                <span><b>Plur#3518</b></span>
+                                <span class="green_text">0.1 ETH</span>
+                            </div>
+                            <div class="auc_lower d-flex justify-content-between align-items-center">
+                                <span class="text-secondary">14 hours left</span>
+                                <a href="#" class="btn btn-outline-danger">Place a bid</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6 col-sm-12 mb-5">
+                        <div class="auction_content">
+                            <img src="./images/auc3.png" alt="auc3" height="100%" width="100%" class="mb-4">
+                            <div class="auc_upper d-flex justify-content-between mb-3">
+                                <span><b>Plur#3518</b></span>
+                                <span class="green_text">0.1 ETH</span>
+                            </div>
+                            <div class="auc_lower d-flex justify-content-between align-items-center">
+                                <span class="text-secondary">14 hours left</span>
+                                <a href="#" class="btn btn-outline-danger">Place a bid</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6 col-sm-12 mb-5">
+                        <div class="auction_content">
+                            <img src="./images/auc4.png" alt="auc4" height="100%" width="100%" class="mb-4">
+                            <div class="auc_upper d-flex justify-content-between mb-3">
+                                <span><b>ClonX#8970</b></span>
+                                <span class="green_text">0.2 ETH</span>
+                            </div>
+                            <div class="auc_lower d-flex justify-content-between align-items-center">
+                                <span class="text-secondary">14 hours left</span>
+                                <a href="#" class="btn btn-outline-danger">Place a bid</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-------------------------------------------------------- collection ------------------------------------------------->
+        <section class="section_padding">
+            <div class="container">
+                <div class="collection1 d-flex justify-content-between align-items-center py-4">
+                    <h2 class="section_heading">Top Collection</h2>
+                </div>
+                <div class="row">
+                    <div class="collection_content col-lg-4 col-md-6 col-sm-12 mb-5">
+                        <div class="collection d-flex justify-content-between align-items-center">
+                            <div class="clctn_img">
+                                <img src="./images/collection1.png" alt="1">
+                            </div>
+                            <div class="clctn_text1">
+                                <span>Bored Ape Yatch Club</span> <br>
+                                <span class="sm_text"> Floor Price: 85 ETH</span>
+                            </div>
+                            <div class="clctn_text1">
+                                <span>3.4K ETH</span> <br>
+                                <span class="green_text">+38.3%</span>
+                            </div>
+
+                        </div>
+                        <div class="collection d-flex justify-content-between align-items-center">
+                            <div class="clctn_img">
+                                <img src="./images/collection2.png" alt="2">
+                            </div>
+                            <div class="clctn_text1">
+                                <span>Bored Ape Yatch Club</span> <br>
+                                <span class="sm_text"> Floor Price: 85 ETH</span>
+                            </div>
+                            <div class="clctn_text1">
+                                <span>3.4K ETH</span> <br>
+                                <span class="text-danger">-9.4%</span>
+                            </div>
+                        </div>
+                        <div class="collection d-flex justify-content-between align-items-center">
+                            <div class="clctn_img">
+                                <img src="./images/collection3.png" alt="3">
+                            </div>
+                            <div class="clctn_text1">
+                                <span>Bored Ape Yatch Club</span> <br>
+                                <span class="sm_text">Floor Price: 85 ETH</span>
+                            </div>
+                            <div class="clctn_text1">
+                                <span>1.1K ETH</span> <br>
+                                <span class="green_text">+22.4%</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="collection_content col-lg-4 col-md-6 col-sm-12 mb-5">
+                        <div class="collection d-flex justify-content-between align-items-center">
+                            <div class="clctn_img">
+                                <img src="./images/collection4.png" alt="4">
+                            </div>
+                            <div class="clctn_text1">
+                                <span>Goblintown.wtf</span> <br>
+                                <span class="sm_text"> Floor Price: 85 ETH</span>
+                            </div>
+                            <div class="clctn_text1">
+                                <span>2.1K ETH</span> <br>
+                                <span class="green_text">+19.2%</span>
+                            </div>
+                        </div>
+                        <div class="collection d-flex justify-content-between align-items-center">
+                            <div class="clctn_img">
+                                <img src="./images/collection5.png" alt="5">
+                            </div>
+                            <div class="clctn_text1">
+                                <span>Azuki</span> <br>
+                                <span class="sm_text"> Floor Price: 85 ETH</span>
+                            </div>
+                            <div class="clctn_text1">
+                                <span>4.1K ETH</span> <br>
+                                <span class="text-danger">-9.3%</span>
+                            </div>
+                        </div>
+                        <div class="collection d-flex justify-content-between align-items-center">
+                            <div class="clctn_img">
+                                <img src="./images/collection6.png" alt="6">
+                            </div>
+                            <div class="clctn_text1">
+                                <span>Shitbeast</span> <br>
+                                <span class="sm_text"> Floor Price: 85 ETH</span>
+                            </div>
+                            <div class="clctn_text1">
+                                <span>3.4K ETH</span> <br>
+                                <span class="green_text">+33.6%</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="collection_content col-lg-4 col-md-6 col-sm-12 mb-5">
+                        <div class="collection d-flex justify-content-between align-items-center">
+                            <div class="clctn_img">
+                                <img src="./images/collection7.png" alt="7">
+                            </div>
+                            <div class="clctn_text1">
+                                <span>PROOF Collective</span> <br>
+                                <span class="sm_text"> Floor Price: 85 ETH</span>
+                            </div>
+                            <div class="clctn_text1">
+                                <span>7.1K ETH</span> <br>
+                                <span class="green_text">+19.4%</span>
+                            </div>
+                        </div>
+                        <div class="collection d-flex justify-content-between align-items-center">
+                            <div class="clctn_img">
+                                <img src="./images/collection8.png" alt="8">
+                            </div>
+                            <div class="clctn_text1">
+                                <span>Doodles</span> <br>
+                                <span class="sm_text"> Floor Price: 85 ETH</span>
+                            </div>
+                            <div class="clctn_text1">
+                                <span>9.1K ETH</span> <br>
+                                <span class="green_text">+29.6%</span>
+                            </div>
+                        </div>
+                        <div class="collection d-flex justify-content-between align-items-center">
+                            <div class="clctn_img">
+                                <img src="./images/collection9.png" alt="9">
+                            </div>
+                            <div class="clctn_text1">
+                                <span>Shitbeast</span> <br>
+                                <span class="sm_text"> Floor Price: 85 ETH</span>
+                            </div>
+                            <div class="clctn_text1">
+                                <span>3.4K ETH</span> <br>
+                                <span class="text-danger">-9.4%</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!----------------------------------------------- discover nft ------------------------------------------------------->
+        <section class="section_padding">
+            <div class="container">
+                <div class="discover d-flex justify-content-between align-items-center py-4">
+                    <h2 class="section_heading">Discover NFT</h2>
+                </div>
+                <div class="row">
+                    <div class="col-lg-3 col-md-6 col-sm-12 mb-5">
+                        <div class="auction_content">
+                            <img src="./images/auc1.png" alt="auc1" height="100%" width="100%" class="mb-4">
+                            <div class="auc_upper d-flex justify-content-between mb-3">
+                                <span><b>Avril15.eth</b></span>
+                                <span class="green_text">4.4 ETH</span>
+                            </div>
+                            <div class="auc_lower d-flex justify-content-between align-items-center">
+                                <span class="text-secondary">14 hours left</span>
+                                <a href="#" class="btn btn-outline-danger">Place a bid</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6 col-sm-12 mb-5">
+                        <div class="auction_content">
+                            <img src="./images/auc2.png" alt="auc2" height="100%" width="100%" class="mb-4">
+                            <div class="auc_upper d-flex justify-content-between mb-3">
+                                <span><b>Plur#3518</b></span>
+                                <span class="green_text">0.1 ETH</span>
+                            </div>
+                            <div class="auc_lower d-flex justify-content-between align-items-center">
+                                <span class="text-secondary">14 hours left</span>
+                                <a href="#" class="btn btn-outline-danger">Place a bid</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6 col-sm-12 mb-5">
+                        <div class="auction_content">
+                            <img src="./images/auc3.png" alt="auc3" height="100%" width="100%" class="mb-4">
+                            <div class="auc_upper d-flex justify-content-between mb-3">
+                                <span><b>Plur#3518</b></span>
+                                <span class="green_text">0.1 ETH</span>
+                            </div>
+                            <div class="auc_lower d-flex justify-content-between align-items-center">
+                                <span class="text-secondary">14 hours left</span>
+                                <a href="#" class="btn btn-outline-danger">Place a bid</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6 col-sm-12 mb-5">
+                        <div class="auction_content">
+                            <img src="./images/auc4.png" alt="auc4" height="100%" width="100%" class="mb-4">
+                            <div class="auc_upper d-flex justify-content-between mb-3">
+                                <span><b>ClonX#8970</b></span>
+                                <span class="green_text">0.2 ETH</span>
+                            </div>
+                            <div class="auc_lower d-flex justify-content-between align-items-center">
+                                <span class="text-secondary">14 hours left</span>
+                                <a href="#" class="btn btn-outline-danger">Place a bid</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-lg-3 col-md-6 col-sm-12 mb-5">
+                        <div class="auction_content">
+                            <img src="./images/discover1.png" alt="dis1" height="100%" width="100%" class="mb-4">
+                            <div class="auc_upper d-flex justify-content-between mb-3">
+                                <span><b>Apes15.eth</b></span>
+                                <span class="green_text">4.4 ETH</span>
+                            </div>
+                            <div class="auc_lower d-flex justify-content-between align-items-center">
+                                <span class="text-secondary">14 hours left</span>
+                                <a href="#" class="btn btn-outline-danger">Place a bid</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6 col-sm-12 mb-5">
+                        <div class="auction_content">
+                            <img src="./images/discover2.png" alt="dis2" height="100%" width="100%" class="mb-4">
+                            <div class="auc_upper d-flex justify-content-between mb-3">
+                                <span><b>Egao#3518</b></span>
+                                <span class="green_text">0.1 ETH</span>
+                            </div>
+                            <div class="auc_lower d-flex justify-content-between align-items-center">
+                                <span class="text-secondary">14 hours left</span>
+                                <a href="#" class="btn btn-outline-danger">Place a bid</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6 col-sm-12 mb-5">
+                        <div class="auction_content">
+                            <img src="./images/discover3.png" alt="dis3" height="100%" width="100%" class="mb-4">
+                            <div class="auc_upper d-flex justify-content-between mb-3">
+                                <span><b>HapeX#2378</b></span>
+                                <span class="green_text">0.1 ETH</span>
+                            </div>
+                            <div class="auc_lower d-flex justify-content-between align-items-center">
+                                <span class="text-secondary">14 hours left</span>
+                                <a href="#" class="btn btn-outline-danger">Place a bid</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6 col-sm-12 mb-5">
+                        <div class="auction_content">
+                            <img src="./images/discover4.png" alt="dis4" height="100%" width="100%" class="mb-4">
+                            <div class="auc_upper d-flex justify-content-between mb-3">
+                                <span><b>ClonX#8970</b></span>
+                                <span class="green_text">0.2 ETH</span>
+                            </div>
+                            <div class="auc_lower d-flex justify-content-between align-items-center">
+                                <span class="text-secondary">14 hours left</span>
+                                <a href="#" class="btn btn-outline-danger">Place a bid</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!--------------------------------------------------------- categories ------------------------------------------------------>
+        <section class="section_padding">
+            <div class="container">
+                <div class="categories d-flex justify-content-between align-items-center py-4">
+                    <h2 class="section_heading">Popular Categories</h2>
+                    <div class="icon d-flex text-white">
+                        <a href="#"><i class="fa-solid fa-angle-left mx-4"></i></a>
+                        <a href="#"><i class="fa-solid fa-angle-right"></i></a>
+                    </div>
+                </div>
+                <div class="row text-center">
+                    <div class="col-lg-3 col-md-6 col-sm-12 mb-5">
+                        <div class="auction_content">
+                            <img src="./images/category1.png" alt="1" height="100%" width="100%" class="mb-4">
+                            <h3>Metaverse</h3>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6 col-sm-12 mb-5">
+                        <div class="auction_content">
+                            <img src="./images/category2.png" alt="2" height="100%" width="100%" class="mb-4">
+                            <h3>Photograpy</h3>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6 col-sm-12 mb-5">
+                        <div class="auction_content">
+                            <img src="./images/category3.png" alt="3" height="100%" width="100%" class="mb-4">
+                            <h3>Digital Art</h3>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6 col-sm-12 mb-5">
+                        <div class="auction_content">
+                            <img src="./images/category4.png" alt="4" height="100%" width="100%" class="mb-4">
+                            <h3>Ethereum</h3>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!--------------------------------------------------------- create and sell ------------------------------------------------------>
+        <section class="section_padding">
+            <div class="container">
+                <div class="c&s py-5">
+                    <h2 class="center_text">Create and Sell Your NFTs</h2>
+                </div>
+                <div class="row create_sell">
+                    <div class="auction_content col-lg-3 col-md-6 col-sm-12 mb-5">
+                        <img src="./images/icon1.png" alt="icon1">
+                        <h3>Set Up Your Wallet</h3>
+                        <p>Once you've set up your wallet of choice, connect it to OpenSea by clicking the wallet icon
+                            in the top right corner. Learn about the wallets we support.</p>
+                    </div>
+                    <div class="auction_content col-lg-3 col-md-6 col-sm-12 mb-5">
+                        <img src="./images/icon2.png" alt="icon2">
+                        <h3>Create Your Collection</h3>
+                        <p>Once you've set up your wallet of choice, connect it to OpenSea by clicking the wallet icon
+                            in the top right corner. Learn about the wallets we support.</p>
+                    </div>
+                    <div class="auction_content col-lg-3 col-md-6 col-sm-12 mb-5">
+                        <img src="./images/icon3.png" alt="icon3">
+                        <h3>Add Your NFTs</h3>
+                        <p>Once you've set up your wallet of choice, connect it to OpenSea by clicking the wallet icon
+                            in the top right corner. Learn about the wallets we support.</p>
+                    </div>
+                    <div class="auction_content col-lg-3 col-md-6 col-sm-12 mb-5">
+                        <img src="./images/icon4.png" alt="icon4">
+                        <h3>List Them For Sale</h3>
+                        <p>Once you've set up your wallet of choice, connect it to OpenSea by clicking the wallet icon
+                            in the top right corner. Learn about the wallets we support.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!--------------------------------------------------------- articles ------------------------------------------------------>
+        <section class="section_padding">
+            <div class="container">
+                <div class="categories d-flex justify-content-between align-items-center py-4">
+                    <h2 class="section_heading">Latest Articles</h2>
+                    <div class="icon d-flex text-white">
+                        <a href="#"><i class="fa-solid fa-angle-left mx-4"></i></a>
+                        <a href="#"><i class="fa-solid fa-angle-right"></i></a>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-lg-4 col-md-6 col-sm-12 mb-5">
+                        <div class="articles auction_content">
+                            <img src="./images/article1.png" alt="1" height="100%" width="100%" class="mb-4">
+                            <h3 class="mb-3">6 Things You Didn't Know You Could Do NEXA</h3>
+                            <p>If You're reading this , You've Probably Listed
+                                bought, and sold on NEXA! Crowds are starting to
+                                gather at</p>
+                            <a href="#">Learn more <img src="./images/btn.png" alt="btn"></a>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6 col-sm-12 mb-5">
+                        <div class="articles auction_content">
+                            <img src="./images/article2.png" alt="2" height="100%" width="100%" class="mb-4">
+                            <h3 class="mb-3">Announcing Our $100m Raise,Led By A1Studioy</h3>
+                            <p>If You're reading this , You've Probably Listed
+                                bought, and sold on NEXA! Crowds are starting to
+                                gather at</p>
+                            <a href="#">Learn more <img src="./images/btn.png" alt="btn"></a>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6 col-sm-12 mb-5">
+                        <div class="articles auction_content">
+                            <img src="./images/article3.png" alt="3" height="100%" width="100%" class="mb-4">
+                            <h3 class="mb-3">The Biggest Drop In Time Square Since New Year</h3>
+                            <p>If You're reading this , You've Probably Listed
+                                bought, and sold on NEXA! Crowds are starting to
+                                gather at</p>
+                            <a href="#">Learn more <img src="./images/btn.png" alt="btn"></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!------------------------------------------------------- footer ----------------------------------------------------------->
+    <footer class="bg-black">
+        <section class="footer section_padding">
+            <div class="container">
+
+                <div class="footer_content row ">
+                    <div class="footer_brand col-lg-5">
+                        <div class="footer_logo">
+                            <a href="#"><img src="./images/logo.png" alt="logo"></a>
+                        </div>
+                        <div class="footer_text">
+                            <span>The world's first and largest digital marketplace for
+                                crypto collectibles and non-fungible tokens (NFTs).
+                                Buy, sell, and discover exclusive digital items.</span>
+                        </div>
+
+                    </div>
+                    <div class="footer_list col-lg-3 col_sm_100 d-flex">
+                        <ul class="list_items">
+                            <li class="list_head mb-3"><a href="#">Marketplaces</a></li>
+                            <li><a href="#">Explore</a></li>
+                            <li><a href="#">Create</a></li>
+                            <li><a href="#">Blog</a></li>
+                            <li><a href="#">How it works</a></li>
+                            <li><a href="#">Help center</a></li>
+                        </ul>
+                        <ul class="list_items">
+                            <li class="list_head mb-3"><a href="#">Useful Links</a></li>
+                            <li><a href="#">Home</a></li>
+                            <li><a href="#">All NFTs</a></li>
+                            <li><a href="#">Collectors</a></li>
+                            <li><a href="#">Features</a></li>
+                            <li><a href="#">Articles</a></li>
+                        </ul>
+                    </div>
+                    <div class="contact_content col-lg-4">
+                        <h3>Get the latest NEXA Updates:-</h3>
+                        <div class="contact_items d-flex justify-content-between">
+                            <input type="text" placeholder="Your Email" class="bg-transparent custom-placeholder"
+                                style="border-color: transparent;"><a href="#"
+                                class="contact_button btn btn-danger">subscribe</a>
+                        </div>
+                        <p>Join NEXA Community</p>
+                        <div class="icon">
+                            <a href="#"><i class="fa-brands fa-facebook-f me-3"></i></a>
+                            <a href="#"><i class="fa-brands fa-twitter me-3"></i></a>
+                            <a href="#"><i class="fa-brands fa-square-instagram me-3"></i></a>
+                            <a href="#"><i class="fa-brands fa-youtube me-3"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <hr>
+                <div class="footer_bar text-center">
+                    <p>Copyright Nexa 2025 . All Rights Reserved.</p>
+                </div>
+            </div>
+        </section>
+    </footer>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <!-------------------------------------------------- popper js ---------------------------------------------------->
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
+        integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
+        crossorigin="anonymous"></script>
+    <!------------------------------------------------- bootstrap js --------------------------------------------------->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.min.js"
+        integrity="sha384-7qAoOXltbVP82dhxHAUje59V5r2YsVfBafyUDxEdApLPmcdhBPg1DKg1ERo0BZlK"
+        crossorigin="anonymous"></script>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <script>
+        AOS.init();
+    </script>
+
+    <!------------------------------------------------- Swiper JS ------------------------------------------------------>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="./js/index.js"></script>
+
+    <!-------------------------------------------------- js link ------------------------------------------------------->
+    <script src="./js/index.js"></script>
+</body>
